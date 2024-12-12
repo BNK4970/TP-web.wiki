@@ -10,3 +10,10 @@ git commit -m "message"
 ```bash
 git push origin main
 ```
+---
+
+```bash
+git remote add origin git@github.com:BNK4970/TP-web.git
+git branch -M main
+git push -u origin main
+```
